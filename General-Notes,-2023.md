@@ -21,3 +21,10 @@ Learning about in-line commands in linux, format =
 $(command wanted)
 
 ex) echo "my username is $(whoami)" = my username is root
+
+possible inline Linux commands:
+* whoami
+* id
+* ifconfig/ip addr
+* uname -a
+* ps -ef
